@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MCP Todos</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header>
+        <h1>MCP Todos</h1>
+        <p>Manage the same todo list from this browser UI or the MCP tools.</p>
+      </header>
+
+      <section class="composer">
+        <form id="todo-form">
+          <input
+            type="text"
+            id="todo-input"
+            name="title"
+            placeholder="Add a new todo"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Add</button>
+        </form>
+      </section>
+
+      <section class="list">
+        <ul id="todo-list" aria-live="polite"></ul>
+      </section>
+
+      <footer>
+        <span id="status" role="status">Ready.</span>
+        <a href="https://modelcontextprotocol.io" target="_blank" rel="noreferrer">Powered by MCP</a>
+      </footer>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
+
+
+
